@@ -16,9 +16,6 @@
             };
           };
         };
-        undo = {
-          enable = true;
-        };
       };
       settings = {
         defaults = {

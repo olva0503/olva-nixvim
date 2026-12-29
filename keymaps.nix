@@ -62,26 +62,10 @@
     }
     {
       mode = "n";
-      key = "<leader>fe";
-      action = "<cmd>Telescope file_browser<cr>";
-      options = {
-        desc = "File browser";
-      };
-    }
-    {
-      mode = "n";
       key = "<leader>ut";
       action = "<cmd>UndotreeToggle<cr>";
       options = {
         desc = "Toggle undotree";
-      };
-    }
-    {
-      mode = "n";
-      key = "<leader>fE";
-      action = "<cmd>Telescope file_browser path=%:p:h select_buffer=true<cr>";
-      options = {
-        desc = "File browser";
       };
     }
     {

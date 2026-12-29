@@ -21,8 +21,6 @@
             "path"
             "snippets"
             "buffer"
-            "spell"
-            # "copilot"
             # Make it too slow
             # "dictionary"
           ];
@@ -38,13 +36,6 @@
             lsp = {
               score_offset = 100;
             };
-            spell = {
-              module = "blink-cmp-spell";
-              name = "Spell";
-              score_offset = -10;
-              opts = {
-              };
-            };
             dictionary = {
               module = "blink-cmp-dictionary";
               name = "Dict";
@@ -54,12 +45,6 @@
               opts = {
               };
             };
-            #   copilot = {
-            #     async = true;
-            #     module = "blink-cmp-copilot";
-            #     name = "copilot";
-            #     score_offset = 100;
-            #   };
           };
         };
         keymap = {
@@ -111,7 +96,6 @@
       };
     };
 
-    blink-cmp-spell.enable = true;
     nvim-autopairs = {
       enable = true;
       settings.fast_wrap.chars = [
